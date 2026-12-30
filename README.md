@@ -4,7 +4,7 @@ Interactive Operating Systems Lab and Simulator. I built Schedulux to learn oper
 
 Created by Muhammad Adnan
 
-**Live demo:** https://adnancodex.github.io/schedulux/
+**Live demo:** https://schedulux-sand.vercel.app/
 
 **Download for Windows:** [Schedulux_Setup.exe](https://github.com/AdnanCodex/schedulux/releases/download/v1.0/Schedulux_Setup.exe)
 
