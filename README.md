@@ -54,7 +54,7 @@ schedulux/
 │       └── styles/           Tailwind + the Schedulux design stylesheet
 ├── backend/                  Python + FastAPI
 │   ├── app/
-│   │   ├── main.py           FastAPI app, CORS, /health
+│   │   ├── main.py           FastAPI app, CORS
 │   │   ├── schemas.py        Pydantic request/response models
 │   │   ├── routers/          cpu, memory, disk, bankers, deadlock
 │   │   └── services/         pure algorithm implementations
@@ -107,20 +107,3 @@ pip install -r requirements-dev.txt
 pytest
 ```
 
-## API endpoints
-
-| Method | Endpoint | Purpose |
-|---|---|---|
-| GET | `/health` | Backend status |
-| POST | `/api/cpu/simulate` | One CPU scheduling algorithm: Gantt timeline, trace, metrics |
-| POST | `/api/cpu/compare` | All 11 CPU algorithms compared |
-| POST | `/api/memory/page-replacement` | FIFO / LRU / Optimal / LFU / Clock frame table |
-| POST | `/api/memory/allocation` | First / Best / Worst / Next Fit allocation |
-| POST | `/api/disk/simulate` | Disk head movement for 6 algorithms |
-| POST | `/api/bankers/safety` | Banker's safety check and safe sequence |
-| POST | `/api/bankers/request` | Test a resource request |
-| POST | `/api/deadlock/detect` | Multi-instance deadlock detection on a resource graph |
-
-Interactive API docs are at http://localhost:8000/docs when the backend is running.
-The frontend API base defaults to `http://localhost:8000` and can be overridden with
-`localStorage.setItem('schedulux-api', 'https://your-backend')` or `window.SCHEDULUX_API`.
